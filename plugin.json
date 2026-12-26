@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.publish",
+  "name": "Publish",
+  "version": "0.1.0",
+  "description": "Publish notes as a static site on GitHub Pages.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-publish"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-publish",
+  "icon": "icon.svg",
+  "category": "productivity",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
